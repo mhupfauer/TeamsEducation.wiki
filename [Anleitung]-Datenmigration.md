@@ -1,4 +1,3 @@
-## Datenmigration
 1. ASV Export starten und .ZIP Datei entpacken
 1. ASV Daten importieren 
 
