@@ -5,4 +5,4 @@ CSV für ExemptList Parameter von `Start-TeacherMigration`
 "Max","Müller"
 ```
 
-Sofern Lehrer in der ASV geführt sind die keine Lizenz benötigen (verliehen an andere Schulen, Mutterschutz, etc.)
+Sofern Lehrer in der ASV geführt sind, die keine Lizenz benötigen (verliehen an andere Schulen, Mutterschutz, etc.)
