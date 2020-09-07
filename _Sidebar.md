@@ -1,4 +1,4 @@
-# [Home](./home)
+# [Home](./)
 
 # Dateiformate
 * [export.xml](./export.xml)
