@@ -36,5 +36,5 @@
 1. Klassen erstellen
 
    ```powershell
-   Start-ClassMigration -data $data -Suffix [Suffix für UPN] -IncludeSeniors <$false, Klassen 11 & 12 werden aus ASV importiert | $true, Klassen 11 & 12 werden nicht aus der ASV importiert>
+   Start-ClassMigration -data $data -Suffix [Suffix für UPN] -IncludeSeniors <$true, Klassen 11 & 12 werden aus ASV importiert | $false, Klassen 11 & 12 werden nicht aus der ASV importiert>
    ```
