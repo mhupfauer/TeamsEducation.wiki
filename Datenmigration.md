@@ -2,7 +2,7 @@
 1. ASV Daten importieren 
 
    ```powershell
-   $data = Get-DataFromAsvXML -XMLPath [PFAD ZUR export.xml]
+   $data = Get-DataFromAsvXML -XMLPath [PFAD ZUR export.xml] -LongClassNames <$true Verwendet den langen Klassennamen | $false>
    ```
 
 1. Schüler importieren (Testlauf)
